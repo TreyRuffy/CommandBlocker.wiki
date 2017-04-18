@@ -1,4 +1,4 @@
-##Plugin Permissions
+** Plugin Permissions
 | Permission | Description | Default |
 | | | |
 | cb.reload | Allows you to reload the plugin | OP |
