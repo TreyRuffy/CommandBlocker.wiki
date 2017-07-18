@@ -4,3 +4,4 @@
 | cb.reload | Allows you to reload the plugin | OP |
 | cb.add | Allows you to add a command to block | OP |
 | cb.remove| Allows you to remove a command to block | OP |
+| cb.bypasstab | Allows you to bypass tab completion | OP |
