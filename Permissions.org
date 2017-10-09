@@ -5,3 +5,5 @@
 | cb.add | Allows you to add a command to block | OP |
 | cb.remove| Allows you to remove a command to block | OP |
 | cb.bypasstab | Allows you to bypass tab completion | OP |
+| cb.addop | Allows you to add a command to op block | False |
+| cb.removeop | Allows you to remove a command from op block | False |
